@@ -1,16 +1,16 @@
-## Tools I maintain
+## From a meeting, a PDF or a codebase to Markdown
 
-[Browse the projects](https://cmadd21mm.github.io/) or open one of the six browser tools directly. Each has an offline HTML download.
+I build Mac apps and browser tools. These three turn a recording, a document or a folder of source files into notes you can edit anywhere.
 
-| Task | Tool |
-| --- | --- |
-| Fit selected source files into a token budget | [ContextKit](https://cmadd21mm.github.io/contextkit/) |
-| Compare input, cache and output charges | [PromptCost](https://cmadd21mm.github.io/promptcost/) |
-| Extract a page range as editable Markdown | [PDFtoMD](https://cmadd21mm.github.io/pdftomd/) |
-| Mask names and identifiers in plain text | [Redact](https://cmadd21mm.github.io/redact/) |
-| Inspect seller prices and health in an AntSeed catalog | [AntScope](https://cmadd21mm.github.io/antscope/) |
-| Reconcile a Base USDC transfer export | [BaseBooks](https://cmadd21mm.github.io/basebooks/) |
+**[Scribe](https://github.com/cmadd21mm/scribe)** records meetings and transcribes them on your Mac. If a decision in your notes looks wrong, jump from the timestamp to the recording and hear the original exchange. Export the notes as Markdown when you’re done. [Download the Mac app](https://github.com/cmadd21mm/scribe/releases/latest)
 
-On macOS, [Scribe](https://github.com/cmadd21mm/scribe) records and transcribes meetings. [MenuMeter](https://github.com/cmadd21mm/menumeter) tracks OpenAI organization spending and [VeniceBar](https://github.com/cmadd21mm/venicebar) shows the DIEM balance until reset.
+### Two things you can try in a browser
 
-For comparing model responses from the terminal, [ModelRace](https://github.com/cmadd21mm/modelrace) writes a [side-by-side report](https://cmadd21mm.github.io/modelrace/sample.html).
+- **[Fit a code review into a token budget](https://cmadd21mm.github.io/contextkit/)** · In ContextKit, set the sample budget to `40`. The README fits but the source file gets skipped. Uncheck `README.md` and the source file takes its place. You can inspect the exact Markdown before copying it.
+- **[Quote a passage from a PDF](https://cmadd21mm.github.io/pdftomd/)** · In PDFtoMD, change the first page to `2` in the sample. Keep the page marker so you can trace the excerpt back to its source. For a table or poem, turn off line reflow.
+
+Both run locally in your browser. You can also download [ContextKit](https://github.com/cmadd21mm/contextkit/releases/latest/download/ContextKit.html) or [PDFtoMD](https://github.com/cmadd21mm/pdftomd/releases/latest/download/PDFtoMD.html) as a single HTML file to use offline.
+
+[Browse all projects](https://cmadd21mm.github.io/) · [Report a file ContextKit skipped](https://github.com/cmadd21mm/contextkit/issues/new) · [Report a PDF conversion problem](https://github.com/cmadd21mm/pdftomd/issues/new)
+
+For bug reports, a short example with fictional data helps me reproduce the problem. Please keep private files and credentials out of public issues.
